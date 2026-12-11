@@ -15,3 +15,5 @@
 - Duplicate records were removed.
 - Department-wise salary analysis was performed.
 - Data was visualized using Matplotlib charts.
+
+## Week 1 Git Assessment Completed

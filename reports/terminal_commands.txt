@@ -1,0 +1,5 @@
+Terminal Commands Used
+
+1. mkdir - Created project folders
+2. cp - Copied summary.txt to src
+3. Select-String - Searched for "Chennai" in employees.csv
